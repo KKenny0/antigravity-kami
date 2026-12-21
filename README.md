@@ -1,6 +1,6 @@
 # <img src="assets/logo.svg" width="34" alt="紙"> Kami for Antigravity
 
-受 [Tw93 的 Kami](https://github.com/tw93/Kami) 启发，为 Antigravity 桌面端制作的原生双主题。浅色「紙」保留暖纸底色和墨蓝重点色，深色「墨」使用炭灰底色和暖灰白正文。
+受 [Tw93 的 Kami](https://github.com/tw93/Kami) 启发，为 Antigravity 桌面端制作的原生双主题。浅色「紙」保留暖纸底色和墨蓝重点色，深色「墨」使用炭灰底色和暖灰白正文。使用 Codex 的读者可下载 [Codex Kami](https://github.com/KKenny0/codex-kami)。
 
 [下载主题](https://github.com/KKenny0/antigravity-kami/releases/latest/download/kami-theme.zip) · [版本记录](https://github.com/KKenny0/antigravity-kami/releases) · [MIT 协议](LICENSE)
 
