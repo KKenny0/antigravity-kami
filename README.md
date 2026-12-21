@@ -8,9 +8,11 @@
 
 代码块使用 18 类 Prism 配色。墨蓝标记关键字，青蓝标记函数，橄榄绿标记字符串。开启 Strong 对比度后，侧栏、卡片和边框会使用单独的配色。
 
-![模拟首页，展示朱砂藏书印和逐渐淡出的纸纹](kami-home.png)
+![模拟首页，左侧浅色「紙」与右侧深色「墨」均展示双语引文和朱砂印章](kami-home.png)
 
-静态纸纹和朱砂「紙」印只出现在首页，对话区保持纯色。两张图均为使用主题文件生成的模拟界面。布局、字体和文件审阅面板的实际效果由客户端决定。
+首页上方同时显示「盈科而后进」和英文意译「Deepen before advancing.」。中文出自《孟子·离娄下》。浅色配「紙」印，深色配「墨」印。原生欢迎语和输入框保留，进入对话后引文、印章和纸纹一同消失。
+
+引文随壁纸尺寸缩小。壁纸宽度不超过 238 像素或高度不超过 310 像素时，仅保留纸纹。两张图均为使用主题文件生成的模拟界面。布局、字体和文件审阅面板的实际效果由客户端决定。
 
 ## 安装与升级
 
@@ -19,6 +21,8 @@
 1. 下载并解压 [kami-theme.zip](https://github.com/KKenny0/antigravity-kami/releases/latest/download/kami-theme.zip)，将其中的 `kami-theme` 文件夹放入 `~/.gemini/config/plugins/`。Windows 可在资源管理器中打开 `%USERPROFILE%\.gemini\config\plugins\`。
 2. 在 **Plugins → Installed** 中确认 `kami-theme` 已启用。安装后的清单路径应为 `~/.gemini/config/plugins/kami-theme/plugin.json`。
 3. 打开 **Settings → Appearance**，选择 **System**，将 **Light Theme** 的预设设为 **Kami · 紙**，将 **Dark Theme** 的预设设为 **Kami · 墨**。只用一种模式时，选择对应的 Light 或 Dark 即可。
+
+从 1.1 升级到 1.2 时，将压缩包内的 `kami-theme` 覆盖到原目录，避免嵌套同名文件夹。两套主题的 ID 和配色保持不变。若仍显示右上角的旧印章，请在外观设置中切换到默认预设，再选回 Kami。
 
 从 1.0 升级时，将新版文件覆盖到原目录，再重新选择一次预设。即使浅色名称未变，客户端也可能沿用旧正文色。新版浅色 Foreground 为 `#252521`。深色预设已更名为「墨」。
 

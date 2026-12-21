@@ -1,6 +1,6 @@
 {
   "name": "kami-theme",
-  "version": "1.1.0",
-  "description": "Kami · 紙与墨。受 tw93/Kami 启发的浅色与深色主题，配有朱砂藏书印、首页纸纹和代码语法配色。",
+  "version": "1.2.0",
+  "description": "Kami · 紙与墨。暖纸与炭灰双主题，首页展示中英双语引文、朱砂印章和渐隐纸纹。",
   "logo": "assets/logo.svg"
 }

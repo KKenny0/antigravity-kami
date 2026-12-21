@@ -80,14 +80,27 @@
 <rect width="100%" height="100%" fill="url(#grain)"/>
 <rect width="100%" height="100%" fill="url(#fiber)"/>
 <rect width="100%" height="100%" fill="url(#strand)"/>
-<svg x="100%" transform="translate(-72 24)" width="48" height="48" viewBox="0 0 100 100" color="#D35A40" opacity=".88">
+<style>
+  #motto { transform: translate(-160px,-44px); }
+  @media (max-width: 440px), (max-height: 520px) {
+    #motto { transform: translate(-120px,-33px) scale(.75); }
+  }
+  @media (max-width: 238px), (max-height: 310px) {
+    #motto { display: none; }
+  }
+</style>
+<svg x="50%" y="18%" width="320" height="88" viewBox="0 0 320 88" id="motto">
+  <text x="141" y="40" text-anchor="middle" fill="#DDDCD3" font-size="32" letter-spacing="2" font-family="'Source Han Serif SC','Noto Serif CJK SC',SimSun,serif">盈科而后进</text>
+  <text x="160" y="72" text-anchor="middle" fill="#B4B2A8" font-size="20" font-family="'EB Garamond',Garamond,Georgia,serif">Deepen before advancing.</text>
+  <svg x="237" y="11" width="32" height="32" viewBox="0 0 100 100" color="#D35A40" opacity=".93">
 <g id="seal" transform="rotate(-2 50 50)">
   <path fill="currentColor" d="M10 3L32 3.5 34 4.6 35 3.4 71 3 73 3.8 89 3Q97 3 96.6 11L97 40 95.7 42 97 43 96.5 68 97 89Q97 97 89 97L64 96.6 61 95.5 60 97 23 96.6 11 97Q3 97 3.4 89L3 76 4 74 3 72 3.6 31 3 11Q3 3 10 3Z"/>
   <g fill="none" stroke="#FFF3DC" stroke-linejoin="round">
     <path stroke-width="2.1" d="M10 29V13Q10 10 14 10L56 10.4M59 10H86Q90 10 90 14L89.7 65M90 67V86Q90 90 86 90L33 89.7M30 90H14Q10 90 10 86L10.2 31"/>
-    <path stroke-width="6" stroke-linecap="round" d="M33 19Q29 27 20 35L34 34M43 24Q34 38 19 52L43 50M40 43L45 55M32 52L31.8 81M22 62Q22 70 18 78M41 62L45 76M80 19Q70 23 55 24L54.5 80 66 74M55 46L82 43M68 23C68 54 72 73 81 80L83 68"/>
+    <path stroke-width="4.7" stroke-linecap="round" d="M25 19H75V38H25ZM50 19V53M34 25L40 32M66 25L60 32M24 46H76M19 54H81M25 60L21 65M40 60L39 65M57 60L59 65M73 60L78 65M50 68V82M29 73H71M19 82H81"/>
   </g>
   <path fill="#FFF3DC" opacity=".62" d="M6 16l2-2-.6 3ZM48 7l4-1-1 1.5ZM92 83l2-3-.4 4ZM18 93l3-1-1 2ZM60 56l1-2 .5 2ZM74 32l2-1-.6 2ZM48 82l1-2 1 1Z"/>
 </g>
+</svg>
 </svg>
 </svg>
