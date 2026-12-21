@@ -23,3 +23,7 @@
 浅色主题沿用 Kami 的暖纸色 `#F5F4ED`、墨蓝色 `#1B365D` 和近黑色 `#141413`。深色强调色、代码高亮、文件差异配色和首页 SVG 为 Antigravity 的阅读与编程场景单独设计。本项目为独立的社区适配，由本仓库维护。
 
 主题格式见 [Google Antigravity 自定义主题文档](https://antigravity.google/docs/themes/)。
+
+## 开源协议
+
+本主题采用 [MIT 协议](LICENSE)。设计来源 [Kami](https://github.com/tw93/Kami) 同样采用 [MIT 协议](https://github.com/tw93/Kami/blob/main/LICENSE)。感谢作者 [Tw93（X 上的 @HiTw93）](https://x.com/HiTw93)。
