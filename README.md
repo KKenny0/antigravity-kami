@@ -1,29 +1,31 @@
-# Kami · 紙 for Antigravity
+# <img src="assets/logo.svg" width="34" alt="紙"> Kami for Antigravity
 
-为 Antigravity 桌面客户端制作的浅色与深色主题。浅色模式使用暖纸底色与墨蓝强调色，深色模式使用暖炭灰与淡墨蓝。两种模式均包含 18 类 Prism 语法配色。首页带有静态纸纹和「紙」字印记，对话区保留纯色背景。
+受 [Tw93 的 Kami](https://github.com/tw93/Kami) 启发，为 Antigravity 桌面端制作的原生双主题。浅色「紙」保留暖纸底色和墨蓝重点色，深色「墨」使用炭灰底色和暖灰白正文。
 
-![浅色与深色主题配色示意图](kami-preview.png)
+[下载主题](https://github.com/KKenny0/antigravity-kami/releases/latest/download/kami-theme.zip) · [版本记录](https://github.com/KKenny0/antigravity-kami/releases) · [MIT 协议](LICENSE)
 
-图中将首页纸纹与对话元素放在一起展示，方便比较两套配色。实际客户端仅在首页显示纸纹。
+![模拟对话，左右分别展示紙与墨的代码高亮、修改记录及输入区](kami-preview.png)
 
-## 安装
+代码块使用 18 类 Prism 配色。墨蓝标记关键字，青蓝标记函数，橄榄绿标记字符串。开启 Strong 对比度后，侧栏、卡片和边框会使用单独的配色。
 
-适用于 Antigravity App 2.42.0 及以上版本。
+![模拟首页，展示朱砂藏书印和逐渐淡出的纸纹](kami-home.png)
 
-1. 从 [Releases](https://github.com/KKenny0/antigravity-kami/releases/latest) 下载 `kami-theme.zip`，解压得到 `kami-theme` 文件夹。
-2. 将整个文件夹放入 `~/.gemini/config/plugins/`。Windows 用户可在资源管理器中打开 `%USERPROFILE%\.gemini\config\plugins\`。确认 `kami-theme/plugin.json` 位于插件目录内。
-3. 在 **Customizations → Installed** 中确认 `kami-theme` 已启用。进入 **Settings → Appearance → Preset**，在浅色和深色模式下分别选择 **Kami · 紙**。
+静态纸纹和朱砂「紙」印只出现在首页，对话区保持纯色。两张图均为使用主题文件生成的模拟界面。布局、字体和文件审阅面板的实际效果由客户端决定。
 
-如需恢复默认外观，在同一菜单中选择 **Default**。
+## 安装与升级
 
-## 设计来源与致谢
+适用于 Antigravity App 2.42.0 及以上版本。已在 Windows 版 2.42.0 中检查两种模式的首页和代码预览。
 
-本项目的视觉设计参考了 [Tw93 的 Kami 官方仓库](https://github.com/tw93/Kami)。感谢 [@tw93](https://github.com/tw93) 对纸张底色、墨蓝强调色与暖灰层次的整理。
+1. 下载并解压 [kami-theme.zip](https://github.com/KKenny0/antigravity-kami/releases/latest/download/kami-theme.zip)，将其中的 `kami-theme` 文件夹放入 `~/.gemini/config/plugins/`。Windows 可在资源管理器中打开 `%USERPROFILE%\.gemini\config\plugins\`。
+2. 在 **Plugins → Installed** 中确认 `kami-theme` 已启用。安装后的清单路径应为 `~/.gemini/config/plugins/kami-theme/plugin.json`。
+3. 打开 **Settings → Appearance**，选择 **System**，将 **Light Theme** 的预设设为 **Kami · 紙**，将 **Dark Theme** 的预设设为 **Kami · 墨**。只用一种模式时，选择对应的 Light 或 Dark 即可。
 
-浅色主题沿用 Kami 的暖纸色 `#F5F4ED`、墨蓝色 `#1B365D` 和近黑色 `#141413`。深色强调色、代码高亮、文件差异配色和首页 SVG 为 Antigravity 的阅读与编程场景单独设计。本项目为独立的社区适配，由本仓库维护。
+从 1.0 升级时，将新版文件覆盖到原目录，再重新选择一次预设。即使浅色名称未变，客户端也可能沿用旧正文色。新版浅色 Foreground 为 `#252521`。深色预设已更名为「墨」。
 
-主题格式见 [Google Antigravity 自定义主题文档](https://antigravity.google/docs/themes/)。
+恢复默认外观时，在同一页面选择 Default Light 或 Default Dark。
 
-## 开源协议
+## 来源与许可
 
-本主题采用 [MIT 协议](LICENSE)。设计来源 [Kami](https://github.com/tw93/Kami) 同样采用 [MIT 协议](https://github.com/tw93/Kami/blob/main/LICENSE)。感谢作者 [Tw93（X 上的 @HiTw93）](https://x.com/HiTw93)。
+感谢 [Tw93](https://x.com/HiTw93) 的 [Kami](https://github.com/tw93/Kami)。本项目沿用暖纸色 `#F5F4ED` 和墨蓝色 `#1B365D`，独立设计了深色配色、语法高亮、纸纹和印章。本项目为社区适配，采用 [MIT 协议](LICENSE)，保留 [Kami 原始版权声明](https://github.com/tw93/Kami/blob/main/LICENSE)。
+
+主题格式参见 [Google Antigravity 自定义主题文档](https://antigravity.google/docs/themes/)。
