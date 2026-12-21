@@ -1,0 +1,52 @@
+{
+  "id": "kami-dark",
+  "label": "Kami · 紙",
+  "mode": "dark",
+  "seeds": {
+    "background": "#141413",
+    "foreground": "#E8E6DC",
+    "primary": "#A8C4E5",
+    "primaryForeground": "#141413",
+    "codeForeground": "#E8E6DC",
+    "sidebar": "#1B1B19",
+    "card": "#262624",
+    "homeGlow": "#A8C4E500",
+    "border": "#3D3D3A",
+    "cardBorder": "#3D3D3A",
+    "link": "#94B9DF",
+    "success": "#98BD96",
+    "warning": "#D9B477",
+    "error": "#D99B8C",
+    "sidebarStrong": "#10100F",
+    "cardStrong": "#30302E",
+    "borderStrong": "#818077",
+    "cardBorderStrong": "#818077"
+  },
+  "syntax": {
+    "comment": "#99978D",
+    "punctuation": "#C2BFB5",
+    "property": "#E8E6DC",
+    "deleted": "#D99B8C",
+    "inserted": "#98BD96",
+    "tag": "#A8C4E5",
+    "constant": "#D9AF80",
+    "number": "#D9AF80",
+    "string": "#A9BF91",
+    "attrName": "#BDAACF",
+    "builtin": "#BDAACF",
+    "operator": "#C2BFB5",
+    "variable": "#E8E6DC",
+    "attrValue": "#A9BF91",
+    "keyword": "#A8C4E5",
+    "function": "#94B9DF",
+    "className": "#BDAACF",
+    "regex": "#D9AF80"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/paper-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "kami-light",
+  "label": "Kami · 紙",
+  "mode": "light",
+  "seeds": {
+    "background": "#F5F4ED",
+    "foreground": "#141413",
+    "primary": "#1B365D",
+    "primaryForeground": "#FAF9F5",
+    "codeForeground": "#3D3D3A",
+    "sidebar": "#F0EEE6",
+    "card": "#FAF9F5",
+    "homeGlow": "#1B365D00",
+    "border": "#D8D5C8",
+    "cardBorder": "#D8D5C8",
+    "link": "#2D5A8A",
+    "success": "#386141",
+    "warning": "#805719",
+    "error": "#984638",
+    "sidebarStrong": "#E8E6DC",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#908E85",
+    "cardBorderStrong": "#908E85"
+  },
+  "syntax": {
+    "comment": "#686761",
+    "punctuation": "#504E49",
+    "property": "#3D3D3A",
+    "deleted": "#984638",
+    "inserted": "#386141",
+    "tag": "#1B365D",
+    "constant": "#875329",
+    "number": "#875329",
+    "string": "#496342",
+    "attrName": "#66547A",
+    "builtin": "#66547A",
+    "operator": "#504E49",
+    "variable": "#141413",
+    "attrValue": "#496342",
+    "keyword": "#1B365D",
+    "function": "#2D5A8A",
+    "className": "#66547A",
+    "regex": "#875329"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/paper-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
